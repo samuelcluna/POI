@@ -1,0 +1,1 @@
+{"app": "memory", "policy": "vpa-inplace", "stages": "5:90s,12:150s,24:150s,36:150s,5:150s", "load_start": 1796594074, "load_end": 1796594791, "alloc_mb": "64"}

@@ -1,0 +1,1 @@
+io degraus=15:90s,40:150s,80:150s,120:150s,15:150s -> 44.5 req/s | avg=4588.6ms p95=11485.9ms p99=20029.3ms | erros=28.76% descartadas=8732

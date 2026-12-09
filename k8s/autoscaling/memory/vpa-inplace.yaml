@@ -1,0 +1,22 @@
+# ajusta requests e limits no pod em execução, sem reiniciar (recria só se não der)
+apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  name: memory-vpa-inplace
+  namespace: poi
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: memory
+  updatePolicy:
+    updateMode: InPlaceOrRecreate
+    # a app tem uma réplica só; sem isso o updater não mexe no pod
+    minReplicas: 1
+  resourcePolicy:
+    containerPolicies:
+      - containerName: memory
+        controlledResources: [cpu, memory]
+        controlledValues: RequestsAndLimits
+        minAllowed: { cpu: 100m, memory: 128Mi }
+        maxAllowed: { cpu: "2", memory: 2Gi }

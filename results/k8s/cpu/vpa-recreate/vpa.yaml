@@ -1,0 +1,59 @@
+apiVersion: v1
+items:
+- apiVersion: autoscaling.k8s.io/v1
+  kind: VerticalPodAutoscaler
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"autoscaling.k8s.io/v1","kind":"VerticalPodAutoscaler","metadata":{"annotations":{},"name":"cpu-vpa-recreate","namespace":"poi"},"spec":{"resourcePolicy":{"containerPolicies":[{"containerName":"cpu","controlledResources":["cpu","memory"],"controlledValues":"RequestsAndLimits","maxAllowed":{"cpu":"2","memory":"2Gi"},"minAllowed":{"cpu":"100m","memory":"128Mi"}}]},"targetRef":{"apiVersion":"apps/v1","kind":"Deployment","name":"cpu"},"updatePolicy":{"minReplicas":1,"updateMode":"Recreate"}}}
+    creationTimestamp: "2026-12-06T13:37:01Z"
+    generation: 1
+    name: cpu-vpa-recreate
+    namespace: poi
+    resourceVersion: "1070377"
+    uid: aa2e50b8-d7c8-4fe7-9397-a8db59e40f45
+  spec:
+    resourcePolicy:
+      containerPolicies:
+      - containerName: cpu
+        controlledResources:
+        - cpu
+        - memory
+        controlledValues: RequestsAndLimits
+        maxAllowed:
+          cpu: "2"
+          memory: 2Gi
+        minAllowed:
+          cpu: 100m
+          memory: 128Mi
+    targetRef:
+      apiVersion: apps/v1
+      kind: Deployment
+      name: cpu
+    updatePolicy:
+      minReplicas: 1
+      updateMode: Recreate
+  status:
+    conditions:
+    - lastTransitionTime: "2026-12-06T13:37:25Z"
+      status: "True"
+      type: RecommendationProvided
+    observedGeneration: 1
+    recommendation:
+      containerRecommendations:
+      - containerName: cpu
+        lowerBound:
+          cpu: 385m
+          memory: 250Mi
+        target:
+          cpu: 1469m
+          memory: 250Mi
+        uncappedTarget:
+          cpu: 1469m
+          memory: 250Mi
+        upperBound:
+          cpu: "2"
+          memory: 2Gi
+kind: List
+metadata:
+  resourceVersion: ""

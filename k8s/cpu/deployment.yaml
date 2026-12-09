@@ -23,10 +23,15 @@ spec:
           resources:
             requests: { cpu: 250m, memory: 128Mi }
             limits: { cpu: "1", memory: 256Mi }
+          # sob sobrecarga o /health demora: probes tolerantes evitam tirar o pod do Service
+          # ou reiniciá-lo só porque está ocupado
           readinessProbe:
             httpGet: { path: /health, port: http }
             periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 3
           livenessProbe:
             httpGet: { path: /health, port: http }
             periodSeconds: 15
-            timeoutSeconds: 5
+            timeoutSeconds: 10
+            failureThreshold: 4

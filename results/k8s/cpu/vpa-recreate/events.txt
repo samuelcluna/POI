@@ -1,0 +1,217 @@
+LAST SEEN   TYPE      REASON                         OBJECT                                        MESSAGE
+60m         Warning   Unhealthy                      pod/cpu-57c8b65856-vnhlp                      Readiness probe failed: Get "http://10.244.0.21:8001/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+60m         Normal    Killing                        pod/cpu-57c8b65856-vnhlp                      Container cpu failed liveness probe, will be restarted
+59m         Normal    Pulling                        pod/cpu-57c8b65856-vnhlp                      Pulling image "samuelclunaa/poi-cpu:latest"
+59m         Normal    Pulled                         pod/cpu-57c8b65856-vnhlp                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.341s (1.341s including waiting). Image size: 74260186 bytes.
+59m         Normal    Started                        pod/cpu-57c8b65856-vnhlp                      Container started
+59m         Normal    Created                        pod/cpu-57c8b65856-vnhlp                      Container created
+55m         Normal    Scheduled                      pod/cpu-57c8b65856-nsl2p                      Successfully assigned poi/cpu-57c8b65856-nsl2p to minikube
+55m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled up replica set cpu-57c8b65856 from 1 to 3
+55m         Normal    SuccessfulCreate               replicaset/cpu-57c8b65856                     Created pod: cpu-57c8b65856-nsl2p
+55m         Normal    SuccessfulCreate               replicaset/cpu-57c8b65856                     Created pod: cpu-57c8b65856-vhfsr
+55m         Normal    Scheduled                      pod/cpu-57c8b65856-vhfsr                      Successfully assigned poi/cpu-57c8b65856-vhfsr to minikube
+55m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled down replica set cpu-57c8b65856 from 3 to 1
+55m         Normal    SuccessfulDelete               replicaset/cpu-57c8b65856                     Deleted pod: cpu-57c8b65856-nsl2p
+55m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled up replica set cpu-57b7d8d9b9 from 0 to 1
+55m         Normal    Scheduled                      pod/cpu-57b7d8d9b9-pth84                      Successfully assigned poi/cpu-57b7d8d9b9-pth84 to minikube
+55m         Normal    Pulling                        pod/cpu-57b7d8d9b9-pth84                      Pulling image "samuelclunaa/poi-cpu:latest"
+55m         Normal    Pulling                        pod/cpu-57c8b65856-vhfsr                      Pulling image "samuelclunaa/poi-cpu:latest"
+55m         Normal    SuccessfulCreate               replicaset/cpu-57b7d8d9b9                     Created pod: cpu-57b7d8d9b9-pth84
+55m         Normal    Pulling                        pod/cpu-57c8b65856-nsl2p                      Pulling image "samuelclunaa/poi-cpu:latest"
+55m         Normal    SuccessfulDelete               replicaset/cpu-57c8b65856                     Deleted pod: cpu-57c8b65856-vhfsr
+55m         Normal    Created                        pod/cpu-57c8b65856-vhfsr                      Container created
+55m         Normal    Pulled                         pod/cpu-57c8b65856-vhfsr                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.4s (1.401s including waiting). Image size: 74260186 bytes.
+55m         Normal    Killing                        pod/cpu-57c8b65856-vhfsr                      Stopping container cpu
+55m         Warning   Unhealthy                      pod/cpu-57c8b65856-vhfsr                      Readiness probe failed: Get "http://10.244.0.23:8001/health": dial tcp 10.244.0.23:8001: connect: connection refused
+55m         Normal    Started                        pod/cpu-57c8b65856-vhfsr                      Container started
+55m         Warning   Unhealthy                      pod/cpu-57c8b65856-nsl2p                      Readiness probe failed: Get "http://10.244.0.24:8001/health": dial tcp 10.244.0.24:8001: connect: connection refused
+55m         Normal    Pulled                         pod/cpu-57c8b65856-nsl2p                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.333s (2.686s including waiting). Image size: 74260186 bytes.
+55m         Normal    Created                        pod/cpu-57c8b65856-nsl2p                      Container created
+55m         Normal    Started                        pod/cpu-57c8b65856-nsl2p                      Container started
+55m         Normal    Killing                        pod/cpu-57c8b65856-nsl2p                      Stopping container cpu
+55m         Normal    Created                        pod/cpu-57b7d8d9b9-pth84                      Container created
+55m         Normal    Pulled                         pod/cpu-57b7d8d9b9-pth84                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.307s (3.598s including waiting). Image size: 74260186 bytes.
+55m         Normal    Started                        pod/cpu-57b7d8d9b9-pth84                      Container started
+55m         Warning   Unhealthy                      pod/cpu-57b7d8d9b9-pth84                      Readiness probe failed: Get "http://10.244.0.25:8001/health": dial tcp 10.244.0.25:8001: connect: connection refused
+55m         Normal    Killing                        pod/cpu-57c8b65856-vnhlp                      Stopping container cpu
+55m         Normal    SuccessfulDelete               replicaset/cpu-57c8b65856                     Deleted pod: cpu-57c8b65856-vnhlp
+55m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled down replica set cpu-57c8b65856 from 1 to 0
+54m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled up replica set cpu-57b7d8d9b9 from 1 to 2
+54m         Normal    Scheduled                      pod/cpu-57b7d8d9b9-25pf7                      Successfully assigned poi/cpu-57b7d8d9b9-25pf7 to minikube
+54m         Normal    SuccessfulRescale              horizontalpodautoscaler/cpu-hpa-conservador   New size: 2; reason: cpu resource utilization (percentage of request) above target
+54m         Normal    SuccessfulCreate               replicaset/cpu-57b7d8d9b9                     Created pod: cpu-57b7d8d9b9-25pf7
+54m         Normal    Pulling                        pod/cpu-57b7d8d9b9-25pf7                      Pulling image "samuelclunaa/poi-cpu:latest"
+54m         Normal    Started                        pod/cpu-57b7d8d9b9-25pf7                      Container started
+54m         Normal    Created                        pod/cpu-57b7d8d9b9-25pf7                      Container created
+54m         Normal    Pulled                         pod/cpu-57b7d8d9b9-25pf7                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.323s (1.323s including waiting). Image size: 74260186 bytes.
+54m         Warning   Unhealthy                      pod/cpu-57b7d8d9b9-25pf7                      Readiness probe failed: Get "http://10.244.0.26:8001/health": dial tcp 10.244.0.26:8001: connect: connection refused
+53m         Normal    Scheduled                      pod/cpu-57b7d8d9b9-9czpt                      Successfully assigned poi/cpu-57b7d8d9b9-9czpt to minikube
+53m         Normal    SuccessfulCreate               replicaset/cpu-57b7d8d9b9                     Created pod: cpu-57b7d8d9b9-9czpt
+53m         Normal    SuccessfulRescale              horizontalpodautoscaler/cpu-hpa-conservador   New size: 3; reason: cpu resource utilization (percentage of request) above target
+53m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled up replica set cpu-57b7d8d9b9 from 2 to 3
+53m         Normal    Pulling                        pod/cpu-57b7d8d9b9-9czpt                      Pulling image "samuelclunaa/poi-cpu:latest"
+53m         Normal    Pulled                         pod/cpu-57b7d8d9b9-9czpt                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.326s (1.326s including waiting). Image size: 74260186 bytes.
+53m         Normal    Created                        pod/cpu-57b7d8d9b9-9czpt                      Container created
+53m         Normal    Started                        pod/cpu-57b7d8d9b9-9czpt                      Container started
+53m         Warning   Unhealthy                      pod/cpu-57b7d8d9b9-9czpt                      Readiness probe failed: Get "http://10.244.0.27:8001/health": dial tcp 10.244.0.27:8001: connect: connection refused
+41m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled down replica set cpu-57b7d8d9b9 from 3 to 1
+41m         Normal    SuccessfulCreate               replicaset/cpu-6c4c76d46f                     Created pod: cpu-6c4c76d46f-sk5jq
+41m         Normal    SuccessfulDelete               replicaset/cpu-57b7d8d9b9                     Deleted pod: cpu-57b7d8d9b9-9czpt
+41m         Normal    Killing                        pod/cpu-57b7d8d9b9-pth84                      Stopping container cpu
+41m         Normal    SuccessfulDelete               replicaset/cpu-57b7d8d9b9                     Deleted pod: cpu-57b7d8d9b9-pth84
+41m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled up replica set cpu-6c4c76d46f from 0 to 1
+41m         Normal    Scheduled                      pod/cpu-6c4c76d46f-sk5jq                      Successfully assigned poi/cpu-6c4c76d46f-sk5jq to minikube
+41m         Normal    Killing                        pod/cpu-57b7d8d9b9-9czpt                      Stopping container cpu
+41m         Normal    Pulling                        pod/cpu-6c4c76d46f-sk5jq                      Pulling image "samuelclunaa/poi-cpu:latest"
+41m         Normal    Pulled                         pod/cpu-6c4c76d46f-sk5jq                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.319s (1.319s including waiting). Image size: 74260186 bytes.
+41m         Normal    Started                        pod/cpu-6c4c76d46f-sk5jq                      Container started
+41m         Normal    Created                        pod/cpu-6c4c76d46f-sk5jq                      Container created
+41m         Warning   Unhealthy                      pod/cpu-6c4c76d46f-sk5jq                      Readiness probe failed: Get "http://10.244.0.29:8001/health": dial tcp 10.244.0.29:8001: connect: connection refused
+41m         Normal    SuccessfulDelete               replicaset/cpu-57b7d8d9b9                     Deleted pod: cpu-57b7d8d9b9-25pf7
+41m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled down replica set cpu-57b7d8d9b9 from 1 to 0
+41m         Normal    Killing                        pod/cpu-57b7d8d9b9-25pf7                      Stopping container cpu
+41m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/cpu-hpa-agressivo     invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+41m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/cpu-hpa-agressivo     failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+41m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/cpu-hpa-agressivo     invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+41m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/cpu-hpa-agressivo     failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+40m         Normal    Scheduled                      pod/cpu-6c4c76d46f-8qfb4                      Successfully assigned poi/cpu-6c4c76d46f-8qfb4 to minikube
+40m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled up replica set cpu-6c4c76d46f from 1 to 3
+40m         Normal    SuccessfulCreate               replicaset/cpu-6c4c76d46f                     Created pod: cpu-6c4c76d46f-mpfrd
+40m         Normal    SuccessfulCreate               replicaset/cpu-6c4c76d46f                     Created pod: cpu-6c4c76d46f-8qfb4
+40m         Normal    SuccessfulRescale              horizontalpodautoscaler/cpu-hpa-agressivo     New size: 3; reason: cpu resource utilization (percentage of request) above target
+40m         Normal    Scheduled                      pod/cpu-6c4c76d46f-mpfrd                      Successfully assigned poi/cpu-6c4c76d46f-mpfrd to minikube
+40m         Normal    Pulling                        pod/cpu-6c4c76d46f-8qfb4                      Pulling image "samuelclunaa/poi-cpu:latest"
+40m         Normal    Pulling                        pod/cpu-6c4c76d46f-mpfrd                      Pulling image "samuelclunaa/poi-cpu:latest"
+40m         Normal    Pulled                         pod/cpu-6c4c76d46f-mpfrd                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.36s (1.361s including waiting). Image size: 74260186 bytes.
+40m         Normal    Created                        pod/cpu-6c4c76d46f-mpfrd                      Container created
+40m         Normal    Started                        pod/cpu-6c4c76d46f-mpfrd                      Container started
+40m         Normal    Pulled                         pod/cpu-6c4c76d46f-8qfb4                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.249s (2.599s including waiting). Image size: 74260186 bytes.
+40m         Normal    Started                        pod/cpu-6c4c76d46f-8qfb4                      Container started
+40m         Normal    Created                        pod/cpu-6c4c76d46f-8qfb4                      Container created
+40m         Warning   Unhealthy                      pod/cpu-6c4c76d46f-8qfb4                      Readiness probe failed: Get "http://10.244.0.30:8001/health": dial tcp 10.244.0.30:8001: connect: connection refused
+40m         Warning   Unhealthy                      pod/cpu-6c4c76d46f-mpfrd                      Readiness probe failed: Get "http://10.244.0.31:8001/health": dial tcp 10.244.0.31:8001: connect: connection refused
+40m         Normal    Pulling                        pod/cpu-6c4c76d46f-2vzr8                      Pulling image "samuelclunaa/poi-cpu:latest"
+40m         Normal    SuccessfulRescale              horizontalpodautoscaler/cpu-hpa-agressivo     New size: 4; reason: cpu resource utilization (percentage of request) above target
+40m         Normal    Scheduled                      pod/cpu-6c4c76d46f-2vzr8                      Successfully assigned poi/cpu-6c4c76d46f-2vzr8 to minikube
+40m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled up replica set cpu-6c4c76d46f from 3 to 4
+40m         Normal    SuccessfulCreate               replicaset/cpu-6c4c76d46f                     Created pod: cpu-6c4c76d46f-2vzr8
+40m         Normal    Created                        pod/cpu-6c4c76d46f-2vzr8                      Container created
+40m         Normal    Pulled                         pod/cpu-6c4c76d46f-2vzr8                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.212s (1.212s including waiting). Image size: 74260186 bytes.
+40m         Normal    Started                        pod/cpu-6c4c76d46f-2vzr8                      Container started
+40m         Warning   Unhealthy                      pod/cpu-6c4c76d46f-2vzr8                      Readiness probe failed: Get "http://10.244.0.32:8001/health": dial tcp 10.244.0.32:8001: connect: connection refused
+38m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled up replica set cpu-6c4c76d46f from 4 to 6
+38m         Normal    SuccessfulCreate               replicaset/cpu-6c4c76d46f                     Created pod: cpu-6c4c76d46f-7jshb
+38m         Normal    Scheduled                      pod/cpu-6c4c76d46f-jt8td                      Successfully assigned poi/cpu-6c4c76d46f-jt8td to minikube
+38m         Normal    SuccessfulRescale              horizontalpodautoscaler/cpu-hpa-agressivo     New size: 6; reason: cpu resource utilization (percentage of request) above target
+38m         Normal    Scheduled                      pod/cpu-6c4c76d46f-7jshb                      Successfully assigned poi/cpu-6c4c76d46f-7jshb to minikube
+38m         Normal    SuccessfulCreate               replicaset/cpu-6c4c76d46f                     Created pod: cpu-6c4c76d46f-jt8td
+38m         Normal    Pulling                        pod/cpu-6c4c76d46f-jt8td                      Pulling image "samuelclunaa/poi-cpu:latest"
+38m         Normal    Pulling                        pod/cpu-6c4c76d46f-7jshb                      Pulling image "samuelclunaa/poi-cpu:latest"
+38m         Normal    Created                        pod/cpu-6c4c76d46f-7jshb                      Container created
+38m         Normal    Started                        pod/cpu-6c4c76d46f-7jshb                      Container started
+38m         Normal    Pulled                         pod/cpu-6c4c76d46f-7jshb                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.369s (1.369s including waiting). Image size: 74260186 bytes.
+38m         Normal    Created                        pod/cpu-6c4c76d46f-jt8td                      Container created
+38m         Warning   Unhealthy                      pod/cpu-6c4c76d46f-7jshb                      Readiness probe failed: Get "http://10.244.0.34:8001/health": dial tcp 10.244.0.34:8001: connect: connection refused
+38m         Normal    Pulled                         pod/cpu-6c4c76d46f-jt8td                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.239s (2.591s including waiting). Image size: 74260186 bytes.
+38m         Normal    Started                        pod/cpu-6c4c76d46f-jt8td                      Container started
+38m         Warning   Unhealthy                      pod/cpu-6c4c76d46f-jt8td                      Readiness probe failed: Get "http://10.244.0.33:8001/health": dial tcp 10.244.0.33:8001: connect: connection refused
+30m         Normal    SuccessfulRescale              horizontalpodautoscaler/cpu-hpa-agressivo     New size: 5; reason: All metrics below target
+30m         Normal    Killing                        pod/cpu-6c4c76d46f-7jshb                      Stopping container cpu
+30m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled down replica set cpu-6c4c76d46f from 6 to 5
+30m         Normal    SuccessfulDelete               replicaset/cpu-6c4c76d46f                     Deleted pod: cpu-6c4c76d46f-7jshb
+29m         Normal    SuccessfulRescale              horizontalpodautoscaler/cpu-hpa-agressivo     New size: 4; reason: All metrics below target
+29m         Normal    Killing                        pod/cpu-6c4c76d46f-jt8td                      Stopping container cpu
+29m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled down replica set cpu-6c4c76d46f from 5 to 4
+29m         Normal    SuccessfulDelete               replicaset/cpu-6c4c76d46f                     Deleted pod: cpu-6c4c76d46f-jt8td
+27m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled down replica set cpu-6c4c76d46f from 4 to 3
+27m         Normal    Killing                        pod/cpu-6c4c76d46f-mpfrd                      Stopping container cpu
+27m         Normal    Killing                        pod/cpu-6c4c76d46f-sk5jq                      Stopping container cpu
+27m         Normal    SuccessfulDelete               replicaset/cpu-6c4c76d46f                     Deleted pod: cpu-6c4c76d46f-mpfrd
+27m         Normal    SuccessfulDelete               replicaset/cpu-6c4c76d46f                     Deleted pod: cpu-6c4c76d46f-sk5jq
+27m         Normal    Killing                        pod/cpu-6c4c76d46f-8qfb4                      Stopping container cpu
+27m         Normal    SuccessfulDelete               replicaset/cpu-6c4c76d46f                     Deleted pod: cpu-6c4c76d46f-8qfb4
+27m         Normal    SuccessfulCreate               replicaset/cpu-7fd4f678fc                     Created pod: cpu-7fd4f678fc-hjvfp
+27m         Normal    Scheduled                      pod/cpu-7fd4f678fc-hjvfp                      Successfully assigned poi/cpu-7fd4f678fc-hjvfp to minikube
+27m         Normal    Pulled                         pod/cpu-7fd4f678fc-hjvfp                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.369s (1.369s including waiting). Image size: 74260186 bytes.
+27m         Warning   Unhealthy                      pod/cpu-7fd4f678fc-hjvfp                      Readiness probe failed: Get "http://10.244.0.36:8001/health": dial tcp 10.244.0.36:8001: connect: connection refused
+27m         Normal    ScalingReplicaSet              deployment/cpu                                (combined from similar events): Scaled down replica set cpu-6c4c76d46f from 1 to 0
+27m         Normal    SuccessfulDelete               replicaset/cpu-6c4c76d46f                     Deleted pod: cpu-6c4c76d46f-2vzr8
+27m         Normal    Killing                        pod/cpu-6c4c76d46f-2vzr8                      Stopping container cpu
+26m         Normal    ResizeCompleted                pod/cpu-7fd4f678fc-hjvfp                      Pod resize completed: {"containers":[{"name":"cpu","resources":{"limits":{"cpu":"572m","memory":"500Mi"},"requests":{"cpu":"143m","memory":"250Mi"}}}],"generation":2}
+26m         Normal    ResizeStarted                  pod/cpu-7fd4f678fc-hjvfp                      Pod resize started: {"containers":[{"name":"cpu","resources":{"limits":{"cpu":"572m","memory":"500Mi"},"requests":{"cpu":"143m","memory":"250Mi"}}}],"generation":2}
+24m         Normal    ResizeStarted                  pod/cpu-7fd4f678fc-hjvfp                      Pod resize started: {"containers":[{"name":"cpu","resources":{"limits":{"cpu":"2684m","memory":"500Mi"},"requests":{"cpu":"671m","memory":"250Mi"}}}],"generation":3}
+24m         Normal    InPlaceResizedByVPA            pod/cpu-7fd4f678fc-hjvfp                      Pod was resized in place by VPA Updater.
+24m         Normal    ResizeCompleted                pod/cpu-7fd4f678fc-hjvfp                      Pod resize completed: {"containers":[{"name":"cpu","resources":{"limits":{"cpu":"2684m","memory":"500Mi"},"requests":{"cpu":"671m","memory":"250Mi"}}}],"generation":3}
+22m         Warning   Unhealthy                      pod/cpu-7fd4f678fc-hjvfp                      Liveness probe failed: Get "http://10.244.0.36:8001/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+21m         Warning   Unhealthy                      pod/cpu-7fd4f678fc-hjvfp                      Readiness probe failed: Get "http://10.244.0.36:8001/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+19m         Normal    Pulled                         pod/cpu-7fd4f678fc-hjvfp                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.334s (1.334s including waiting). Image size: 74260186 bytes.
+18m         Normal    Killing                        pod/cpu-7fd4f678fc-hjvfp                      Container cpu failed liveness probe, will be restarted
+17m         Normal    Pulling                        pod/cpu-7fd4f678fc-hjvfp                      Pulling image "samuelclunaa/poi-cpu:latest"
+17m         Normal    Created                        pod/cpu-7fd4f678fc-hjvfp                      Container created
+17m         Normal    Pulled                         pod/cpu-7fd4f678fc-hjvfp                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.32s (1.321s including waiting). Image size: 74260186 bytes.
+17m         Normal    Started                        pod/cpu-7fd4f678fc-hjvfp                      Container started
+14m         Normal    SuccessfulDelete               replicaset/cpu-7fd4f678fc                     Deleted pod: cpu-7fd4f678fc-85ncn
+14m         Normal    Scheduled                      pod/cpu-7fd4f678fc-85ncn                      Successfully assigned poi/cpu-7fd4f678fc-85ncn to minikube
+14m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                     Created pod: cpu-7cc4944cc9-n9khw
+14m         Normal    Scheduled                      pod/cpu-7cc4944cc9-n9khw                      Successfully assigned poi/cpu-7cc4944cc9-n9khw to minikube
+14m         Normal    Scheduled                      pod/cpu-7fd4f678fc-272ml                      Successfully assigned poi/cpu-7fd4f678fc-272ml to minikube
+14m         Normal    SuccessfulDelete               replicaset/cpu-7fd4f678fc                     Deleted pod: cpu-7fd4f678fc-272ml
+14m         Normal    SuccessfulCreate               replicaset/cpu-7fd4f678fc                     Created pod: cpu-7fd4f678fc-85ncn
+14m         Normal    SuccessfulCreate               replicaset/cpu-7fd4f678fc                     Created pod: cpu-7fd4f678fc-272ml
+14m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled up replica set cpu-7cc4944cc9 from 0 to 1
+14m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled up replica set cpu-7fd4f678fc from 1 to 3
+14m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled down replica set cpu-7fd4f678fc from 3 to 1
+14m         Normal    Pulling                        pod/cpu-7fd4f678fc-85ncn                      Pulling image "samuelclunaa/poi-cpu:latest"
+14m         Normal    Pulling                        pod/cpu-7fd4f678fc-272ml                      Pulling image "samuelclunaa/poi-cpu:latest"
+14m         Normal    Pulling                        pod/cpu-7cc4944cc9-n9khw                      Pulling image "samuelclunaa/poi-cpu:latest"
+14m         Normal    Pulled                         pod/cpu-7fd4f678fc-272ml                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.342s (1.342s including waiting). Image size: 74260186 bytes.
+14m         Normal    Created                        pod/cpu-7fd4f678fc-272ml                      Container created
+14m         Normal    Started                        pod/cpu-7fd4f678fc-272ml                      Container started
+14m         Normal    Killing                        pod/cpu-7fd4f678fc-272ml                      Stopping container cpu
+14m         Warning   Unhealthy                      pod/cpu-7fd4f678fc-272ml                      Readiness probe failed: Get "http://10.244.0.38:8001/health": dial tcp 10.244.0.38:8001: connect: connection refused
+14m         Normal    Pulled                         pod/cpu-7fd4f678fc-85ncn                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.26s (2.562s including waiting). Image size: 74260186 bytes.
+14m         Normal    Created                        pod/cpu-7fd4f678fc-85ncn                      Container created
+14m         Normal    Started                        pod/cpu-7fd4f678fc-85ncn                      Container started
+14m         Normal    Killing                        pod/cpu-7fd4f678fc-85ncn                      Stopping container cpu
+14m         Warning   Unhealthy                      pod/cpu-7fd4f678fc-85ncn                      Readiness probe failed: Get "http://10.244.0.39:8001/health": dial tcp 10.244.0.39:8001: connect: connection refused
+14m         Normal    Pulled                         pod/cpu-7cc4944cc9-n9khw                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.241s (3.354s including waiting). Image size: 74260186 bytes.
+14m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-n9khw                      Readiness probe failed: Get "http://10.244.0.40:8001/health": dial tcp 10.244.0.40:8001: connect: connection refused
+14m         Normal    Created                        pod/cpu-7cc4944cc9-n9khw                      Container created
+14m         Normal    Started                        pod/cpu-7cc4944cc9-n9khw                      Container started
+13m         Normal    ScalingReplicaSet              deployment/cpu                                Scaled down replica set cpu-7fd4f678fc from 1 to 0
+13m         Normal    Killing                        pod/cpu-7fd4f678fc-hjvfp                      Stopping container cpu
+13m         Normal    SuccessfulDelete               replicaset/cpu-7fd4f678fc                     Deleted pod: cpu-7fd4f678fc-hjvfp
+12m         Normal    Killing                        pod/cpu-7cc4944cc9-n9khw                      Stopping container cpu
+12m         Normal    EvictedByVPA                   pod/cpu-7cc4944cc9-n9khw                      Pod was evicted by VPA Updater to apply resource recommendation.
+12m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                     Created pod: cpu-7cc4944cc9-dvv2z
+12m         Normal    Pulling                        pod/cpu-7cc4944cc9-dvv2z                      Pulling image "samuelclunaa/poi-cpu:latest"
+12m         Normal    Scheduled                      pod/cpu-7cc4944cc9-dvv2z                      Successfully assigned poi/cpu-7cc4944cc9-dvv2z to minikube
+12m         Normal    EvictedPod                     verticalpodautoscaler/cpu-vpa-recreate        VPA Updater evicted Pod cpu-7cc4944cc9-n9khw to apply resource recommendation.
+12m         Normal    Started                        pod/cpu-7cc4944cc9-dvv2z                      Container started
+12m         Normal    Created                        pod/cpu-7cc4944cc9-dvv2z                      Container created
+12m         Normal    Pulled                         pod/cpu-7cc4944cc9-dvv2z                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.341s (1.341s including waiting). Image size: 74260186 bytes.
+12m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-dvv2z                      Readiness probe failed: Get "http://10.244.0.41:8001/health": dial tcp 10.244.0.41:8001: connect: connection refused
+10m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-dvv2z                      Liveness probe failed: Get "http://10.244.0.41:8001/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+10m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-dvv2z                      Readiness probe failed: Get "http://10.244.0.41:8001/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+9m26s       Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                     Created pod: cpu-7cc4944cc9-5xwq7
+9m26s       Normal    Killing                        pod/cpu-7cc4944cc9-dvv2z                      Stopping container cpu
+9m26s       Normal    EvictedByVPA                   pod/cpu-7cc4944cc9-dvv2z                      Pod was evicted by VPA Updater to apply resource recommendation.
+9m26s       Normal    EvictedPod                     verticalpodautoscaler/cpu-vpa-recreate        VPA Updater evicted Pod cpu-7cc4944cc9-dvv2z to apply resource recommendation.
+9m26s       Normal    Scheduled                      pod/cpu-7cc4944cc9-5xwq7                      Successfully assigned poi/cpu-7cc4944cc9-5xwq7 to minikube
+9m25s       Normal    Pulling                        pod/cpu-7cc4944cc9-5xwq7                      Pulling image "samuelclunaa/poi-cpu:latest"
+9m24s       Normal    Pulled                         pod/cpu-7cc4944cc9-5xwq7                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.328s (1.328s including waiting). Image size: 74260186 bytes.
+9m24s       Normal    Created                        pod/cpu-7cc4944cc9-5xwq7                      Container created
+9m24s       Normal    Started                        pod/cpu-7cc4944cc9-5xwq7                      Container started
+9m23s       Warning   Unhealthy                      pod/cpu-7cc4944cc9-5xwq7                      Readiness probe failed: Get "http://10.244.0.42:8001/health": dial tcp 10.244.0.42:8001: connect: connection refused
+8m1s        Warning   Unhealthy                      pod/cpu-7cc4944cc9-5xwq7                      Liveness probe failed: Get "http://10.244.0.42:8001/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+4m13s       Warning   Unhealthy                      pod/cpu-7cc4944cc9-5xwq7                      Readiness probe failed: Get "http://10.244.0.42:8001/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2m26s       Normal    EvictedPod                     verticalpodautoscaler/cpu-vpa-recreate        VPA Updater evicted Pod cpu-7cc4944cc9-5xwq7 to apply resource recommendation.
+2m26s       Normal    EvictedByVPA                   pod/cpu-7cc4944cc9-5xwq7                      Pod was evicted by VPA Updater to apply resource recommendation.
+2m26s       Normal    Killing                        pod/cpu-7cc4944cc9-5xwq7                      Stopping container cpu
+2m26s       Normal    Scheduled                      pod/cpu-7cc4944cc9-85dvh                      Successfully assigned poi/cpu-7cc4944cc9-85dvh to minikube
+2m26s       Normal    Pulling                        pod/cpu-7cc4944cc9-85dvh                      Pulling image "samuelclunaa/poi-cpu:latest"
+2m26s       Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                     Created pod: cpu-7cc4944cc9-85dvh
+2m24s       Normal    Pulled                         pod/cpu-7cc4944cc9-85dvh                      Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.324s (1.325s including waiting). Image size: 74260186 bytes.
+2m24s       Normal    Created                        pod/cpu-7cc4944cc9-85dvh                      Container created
+2m24s       Normal    Started                        pod/cpu-7cc4944cc9-85dvh                      Container started
+2m23s       Warning   Unhealthy                      pod/cpu-7cc4944cc9-85dvh                      Readiness probe failed: Get "http://10.244.0.43:8001/health": dial tcp 10.244.0.43:8001: connect: connection refused

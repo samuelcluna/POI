@@ -1,0 +1,61 @@
+LAST SEEN   TYPE      REASON                OBJECT                         MESSAGE
+13m         Normal    Killing               pod/cpu-7cc4944cc9-h8g2v       Stopping container cpu
+13m         Normal    Killing               pod/io-0                       Stopping container io
+13m         Normal    Scheduled             pod/memory-56f9c95f78-lcd44    Successfully assigned poi/memory-56f9c95f78-lcd44 to minikube
+13m         Normal    Killing               pod/memory-56f9c95f78-5jzw7    Stopping container memory
+13m         Normal    Killing               pod/cpu-7cc4944cc9-vs44w       Stopping container cpu
+13m         Normal    SuccessfulCreate      replicaset/memory-56f9c95f78   Created pod: memory-56f9c95f78-lcd44
+13m         Normal    Scheduled             pod/cpu-7cc4944cc9-g9rmd       Successfully assigned poi/cpu-7cc4944cc9-g9rmd to minikube
+13m         Normal    SuccessfulCreate      replicaset/cpu-7cc4944cc9      Created pod: cpu-7cc4944cc9-tqszt
+13m         Normal    SuccessfulCreate      replicaset/cpu-7cc4944cc9      Created pod: cpu-7cc4944cc9-g9rmd
+13m         Normal    Scheduled             pod/cpu-7cc4944cc9-8z2lx       Successfully assigned poi/cpu-7cc4944cc9-8z2lx to minikube
+13m         Normal    Scheduled             pod/cpu-7cc4944cc9-tqszt       Successfully assigned poi/cpu-7cc4944cc9-tqszt to minikube
+13m         Normal    SuccessfulCreate      replicaset/cpu-7cc4944cc9      Created pod: cpu-7cc4944cc9-8z2lx
+13m         Normal    Killing               pod/cpu-7cc4944cc9-v5z9f       Stopping container cpu
+13m         Normal    Scheduled             pod/io-0                       Successfully assigned poi/io-0 to minikube
+13m         Normal    Pulling               pod/cpu-7cc4944cc9-tqszt       Pulling image "samuelclunaa/poi-cpu:latest"
+13m         Normal    Pulling               pod/cpu-7cc4944cc9-8z2lx       Pulling image "samuelclunaa/poi-cpu:latest"
+13m         Normal    Pulling               pod/cpu-7cc4944cc9-g9rmd       Pulling image "samuelclunaa/poi-cpu:latest"
+13m         Normal    SuccessfulCreate      statefulset/io                 Create Pod io-0 in StatefulSet io successful
+13m         Normal    Created               pod/cpu-7cc4944cc9-tqszt       Container created
+13m         Normal    Pulled                pod/cpu-7cc4944cc9-tqszt       Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.686s (1.687s including waiting). Image size: 74260186 bytes.
+13m         Normal    Pulling               pod/io-0                       Pulling image "samuelclunaa/poi-io:latest"
+13m         Normal    Started               pod/cpu-7cc4944cc9-tqszt       Container started
+13m         Warning   Unhealthy             pod/cpu-7cc4944cc9-tqszt       Readiness probe failed: Get "http://10.244.0.113:8001/health": dial tcp 10.244.0.113:8001: connect: connection refused
+13m         Normal    Pulled                pod/cpu-7cc4944cc9-g9rmd       Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.223s (2.855s including waiting). Image size: 74260186 bytes.
+13m         Warning   Unhealthy             pod/memory-56f9c95f78-5jzw7    Readiness probe failed: Get "http://10.244.0.109:8002/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13m         Normal    Started               pod/cpu-7cc4944cc9-g9rmd       Container started
+13m         Normal    Created               pod/cpu-7cc4944cc9-g9rmd       Container created
+13m         Normal    Started               pod/cpu-7cc4944cc9-8z2lx       Container started
+13m         Warning   Unhealthy             pod/cpu-7cc4944cc9-8z2lx       Readiness probe failed: Get "http://10.244.0.116:8001/health": dial tcp 10.244.0.116:8001: connect: connection refused
+13m         Warning   Unhealthy             pod/cpu-7cc4944cc9-g9rmd       Readiness probe failed: Get "http://10.244.0.114:8001/health": dial tcp 10.244.0.114:8001: connect: connection refused
+13m         Normal    Created               pod/cpu-7cc4944cc9-8z2lx       Container created
+13m         Normal    Pulled                pod/cpu-7cc4944cc9-8z2lx       Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.248s (3.883s including waiting). Image size: 74260186 bytes.
+13m         Normal    Pulled                pod/memory-56f9c95f78-lcd44    Successfully pulled image "samuelclunaa/poi-memory:latest" in 1.265s (5.116s including waiting). Image size: 74260201 bytes.
+13m         Normal    Created               pod/io-0                       Container created
+13m         Normal    Pulled                pod/io-0                       Successfully pulled image "samuelclunaa/poi-io:latest" in 1.268s (5.491s including waiting). Image size: 74260181 bytes.
+13m         Normal    Started               pod/io-0                       Container started
+13m         Warning   Unhealthy             pod/io-0                       Startup probe failed: Get "http://10.244.0.117:8003/health": dial tcp 10.244.0.117:8003: connect: connection refused
+9m29s       Normal    ResizeStarted         pod/memory-56f9c95f78-lcd44    Pod resize started: {"containers":[{"name":"memory","resources":{"limits":{"cpu":"4672m","memory":"594328424"},"requests":{"cpu":"1168m","memory":"297164212"}}}],"generation":2}
+9m29s       Normal    ResizeCompleted       pod/memory-56f9c95f78-lcd44    Pod resize completed: {"containers":[{"name":"memory","resources":{"limits":{"cpu":"4672m","memory":"594328424"},"requests":{"cpu":"1168m","memory":"297164212"}}}],"generation":2}
+8m37s       Warning   Unhealthy             pod/memory-56f9c95f78-lcd44    Readiness probe failed: Get "http://10.244.0.115:8002/health": read tcp 10.244.0.1:52142->10.244.0.115:8002: read: connection reset by peer
+8m35s       Normal    Pulled                pod/memory-56f9c95f78-lcd44    Successfully pulled image "samuelclunaa/poi-memory:latest" in 1.317s (1.317s including waiting). Image size: 74260201 bytes.
+8m29s       Normal    ResizeCompleted       pod/memory-56f9c95f78-lcd44    Pod resize completed: {"containers":[{"name":"memory","resources":{"limits":{"cpu":"4672m","memory":"647044844"},"requests":{"cpu":"1168m","memory":"323522422"}}}],"generation":3}
+8m29s       Normal    ResizeStarted         pod/memory-56f9c95f78-lcd44    Pod resize started: {"containers":[{"name":"memory","resources":{"limits":{"cpu":"4672m","memory":"647044844"},"requests":{"cpu":"1168m","memory":"323522422"}}}],"generation":3}
+8m23s       Warning   Unhealthy             pod/memory-56f9c95f78-lcd44    Readiness probe failed: Get "http://10.244.0.115:8002/health": read tcp 10.244.0.1:40524->10.244.0.115:8002: read: connection reset by peer
+8m21s       Normal    Pulled                pod/memory-56f9c95f78-lcd44    Successfully pulled image "samuelclunaa/poi-memory:latest" in 1.268s (1.268s including waiting). Image size: 74260201 bytes.
+7m48s       Warning   Unhealthy             pod/memory-56f9c95f78-lcd44    Readiness probe failed: Get "http://10.244.0.115:8002/health": EOF
+7m48s       Warning   Unhealthy             pod/memory-56f9c95f78-lcd44    Liveness probe failed: Get "http://10.244.0.115:8002/health": dial tcp 10.244.0.115:8002: connect: connection refused
+7m45s       Warning   BackOff               pod/memory-56f9c95f78-lcd44    Back-off restarting failed container memory in pod memory-56f9c95f78-lcd44_poi(ab1ca893-a4a4-4851-a75a-8ecdaa332667)
+7m35s       Normal    Pulled                pod/memory-56f9c95f78-lcd44    Successfully pulled image "samuelclunaa/poi-memory:latest" in 1.347s (1.347s including waiting). Image size: 74260201 bytes.
+7m35s       Normal    Started               pod/memory-56f9c95f78-lcd44    Container started
+7m34s       Warning   Unhealthy             pod/memory-56f9c95f78-lcd44    Readiness probe failed: Get "http://10.244.0.115:8002/health": dial tcp 10.244.0.115:8002: connect: connection refused
+7m29s       Normal    InPlaceResizedByVPA   pod/memory-56f9c95f78-lcd44    Pod was resized in place by VPA Updater.
+7m29s       Normal    ResizeStarted         pod/memory-56f9c95f78-lcd44    Pod resize started: {"containers":[{"name":"memory","resources":{"limits":{"cpu":"4672m","memory":"1023545972"},"requests":{"cpu":"1168m","memory":"511772986"}}}],"generation":4}
+7m29s       Normal    ResizeCompleted       pod/memory-56f9c95f78-lcd44    Pod resize completed: {"containers":[{"name":"memory","resources":{"limits":{"cpu":"4672m","memory":"1023545972"},"requests":{"cpu":"1168m","memory":"511772986"}}}],"generation":4}
+6m53s       Warning   Unhealthy             pod/memory-56f9c95f78-lcd44    Liveness probe failed: Get "http://10.244.0.115:8002/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+6m8s        Normal    Killing               pod/memory-56f9c95f78-lcd44    Container memory failed liveness probe, will be restarted
+6m3s        Normal    Pulling               pod/memory-56f9c95f78-lcd44    Pulling image "samuelclunaa/poi-memory:latest"
+6m2s        Normal    Pulled                pod/memory-56f9c95f78-lcd44    Successfully pulled image "samuelclunaa/poi-memory:latest" in 1.32s (1.32s including waiting). Image size: 74260201 bytes.
+6m2s        Normal    Created               pod/memory-56f9c95f78-lcd44    Container created
+3m41s       Warning   Unhealthy             pod/memory-56f9c95f78-lcd44    Readiness probe failed: Get "http://10.244.0.115:8002/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)

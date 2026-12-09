@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #   loadtest/run_k6.sh <cpu|memory|io> <req/s> <duração> <dir_saida> [base_url]
-# Opcionais: ENDPOINT, RAW=1 (salva k6_raw.csv.gz), MAX_VUS, ALLOC_MB
+# Opcionais: ENDPOINT, RAW=1 (salva k6_raw.csv.gz), MAX_VUS, ALLOC_MB, STAGES (taxa:duração,...)
 set -euo pipefail
 [ $# -ge 4 ] || { sed -n '2,3p' "$0"; exit 1; }
 APP="$1" RATE="$2" DURATION="$3" OUT="$4" BASE_URL="${5:-http://localhost:8000}"
@@ -24,7 +24,7 @@ fi
 
 ARGS=(run --quiet
   -e "RATE=$RATE" -e "DURATION=$DURATION" -e "BASE_URL=$BASE_URL" -e "SUMMARY=$OUT_IN/k6_summary.json")
-for var in ENDPOINT MAX_VUS ALLOC_MB CACHE_KEYS SEEDED_RECORDS; do
+for var in ENDPOINT MAX_VUS ALLOC_MB CACHE_KEYS SEEDED_RECORDS STAGES; do
   [ -n "${!var:-}" ] && ARGS+=(-e "$var=${!var}")
 done
 [ "${RAW:-0}" = 1 ] && ARGS+=(--out "csv=$OUT_IN/k6_raw.csv.gz")

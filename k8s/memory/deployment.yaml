@@ -26,10 +26,15 @@ spec:
             # /alloc pede até 512 MB de uma vez, além do cache
             requests: { cpu: 250m, memory: 512Mi }
             limits: { cpu: "1", memory: 1Gi }
+          # sob sobrecarga o /health demora: probes tolerantes evitam tirar o pod do Service
+          # ou reiniciá-lo só porque está ocupado
           readinessProbe:
             httpGet: { path: /health, port: http }
             periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 3
           livenessProbe:
             httpGet: { path: /health, port: http }
             periodSeconds: 15
-            timeoutSeconds: 5
+            timeoutSeconds: 10
+            failureThreshold: 4

@@ -1,0 +1,1 @@
+cpu degraus=2:90s,5:150s,10:150s,15:150s,2:150s -> 6.9 req/s | avg=6095.3ms p95=29310.4ms p99=30000.5ms | erros=52.06% descartadas=239

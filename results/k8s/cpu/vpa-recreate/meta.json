@@ -1,0 +1,1 @@
+{"app": "cpu", "policy": "vpa-recreate", "stages": "2:90s,5:150s,10:150s,15:150s,2:150s", "load_start": 1796564252, "load_end": 1796564968, "alloc_mb": "64"}

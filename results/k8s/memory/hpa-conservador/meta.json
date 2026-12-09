@@ -1,0 +1,1 @@
+{"app": "memory", "policy": "hpa-conservador", "stages": "5:90s,12:150s,24:150s,36:150s,5:150s", "load_start": 1796583862, "load_end": 1796584579, "alloc_mb": "64"}

@@ -1,0 +1,20 @@
+{
+  "app": "memory",
+  "endpoint": "mix",
+  "rate_target": 1,
+  "duration": "1s",
+  "requests": 12409,
+  "throughput_rps": 17.355199826030624,
+  "error_rate": 0,
+  "dropped_iterations": 0,
+  "vus_max": 144,
+  "latency_ms": {
+    "avg": 179.22406440228806,
+    "min": 5.170974,
+    "p50": 157.113101,
+    "p90": 398.02458880000006,
+    "p95": 450.5909123999999,
+    "p99": 687.27280104,
+    "max": 1821.913718
+  }
+}

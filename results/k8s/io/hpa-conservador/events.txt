@@ -1,0 +1,261 @@
+LAST SEEN   TYPE      REASON                         OBJECT                                       MESSAGE
+60m         Normal    SuccessfulCreate               statefulset/io                               Create Pod io-4 in StatefulSet io successful
+60m         Normal    SuccessfulCreate               statefulset/io                               Create Claim data-io-4 Pod io-4 in StatefulSet io success
+60m         Normal    SuccessfulRescale              horizontalpodautoscaler/io-hpa-agressivo     New size: 6; reason: cpu resource utilization (percentage of request) above target
+60m         Normal    ProvisioningSucceeded          persistentvolumeclaim/data-io-4              Successfully provisioned volume pvc-64d97e73-40d6-4af9-b259-34ffd97850c9
+60m         Normal    Provisioning                   persistentvolumeclaim/data-io-4              External provisioner is provisioning volume for claim "poi/data-io-4"
+60m         Normal    ExternalProvisioning           persistentvolumeclaim/data-io-4              Waiting for a volume to be created either by the external provisioner 'k8s.io/minikube-hostpath' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+60m         Warning   FailedScheduling               pod/io-4                                     0/1 nodes are available: pod has unbound immediate PersistentVolumeClaims. not found
+60m         Normal    Scheduled                      pod/io-4                                     Successfully assigned poi/io-4 to minikube
+60m         Normal    Pulling                        pod/io-4                                     Pulling image "samuelclunaa/poi-io:latest"
+60m         Normal    Pulled                         pod/io-4                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.386s (1.386s including waiting). Image size: 74260181 bytes.
+60m         Normal    Created                        pod/io-4                                     Container created
+60m         Normal    Started                        pod/io-4                                     Container started
+60m         Warning   Unhealthy                      pod/io-4                                     Startup probe failed: Get "http://10.244.0.143:8003/health": dial tcp 10.244.0.143:8003: connect: connection refused
+60m         Normal    SuccessfulCreate               statefulset/io                               Create Pod io-5 in StatefulSet io successful
+60m         Warning   FailedScheduling               pod/io-5                                     0/1 nodes are available: pod has unbound immediate PersistentVolumeClaims. not found
+60m         Normal    Scheduled                      pod/io-5                                     Successfully assigned poi/io-5 to minikube
+60m         Normal    ExternalProvisioning           persistentvolumeclaim/data-io-5              Waiting for a volume to be created either by the external provisioner 'k8s.io/minikube-hostpath' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+60m         Normal    Provisioning                   persistentvolumeclaim/data-io-5              External provisioner is provisioning volume for claim "poi/data-io-5"
+60m         Normal    ProvisioningSucceeded          persistentvolumeclaim/data-io-5              Successfully provisioned volume pvc-90e9c56b-40d5-489c-b5d5-b462edf20c5d
+60m         Normal    SuccessfulCreate               statefulset/io                               Create Claim data-io-5 Pod io-5 in StatefulSet io success
+60m         Normal    Pulling                        pod/io-5                                     Pulling image "samuelclunaa/poi-io:latest"
+60m         Normal    Created                        pod/io-5                                     Container created
+60m         Normal    Started                        pod/io-5                                     Container started
+60m         Normal    Pulled                         pod/io-5                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.282s (1.282s including waiting). Image size: 74260181 bytes.
+60m         Warning   Unhealthy                      pod/io-5                                     Startup probe failed: Get "http://10.244.0.144:8003/health": dial tcp 10.244.0.144:8003: connect: connection refused
+50m         Normal    Killing                        pod/io-5                                     Stopping container io
+50m         Normal    SuccessfulDelete               statefulset/io                               Delete Pod io-5 in StatefulSet io successful
+50m         Normal    SuccessfulRescale              horizontalpodautoscaler/io-hpa-agressivo     New size: 5; reason: All metrics below target
+50m         Normal    SuccessfulDelete               statefulset/io                               Delete Pod io-4 in StatefulSet io successful
+50m         Normal    SuccessfulRescale              horizontalpodautoscaler/io-hpa-agressivo     New size: 4; reason: All metrics below target
+50m         Normal    Killing                        pod/io-4                                     Stopping container io
+49m         Normal    SuccessfulDelete               statefulset/io                               Delete Pod io-3 in StatefulSet io successful
+49m         Normal    Killing                        pod/io-3                                     Stopping container io
+49m         Normal    SuccessfulRescale              horizontalpodautoscaler/io-hpa-agressivo     New size: 3; reason: All metrics below target
+49m         Normal    SuccessfulRescale              horizontalpodautoscaler/io-hpa-agressivo     New size: 1; reason: All metrics below target
+49m         Normal    Killing                        pod/io-2                                     Stopping container io
+49m         Normal    Killing                        pod/io-1                                     Stopping container io
+48m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-b7x8m
+48m         Normal    Scheduled                      pod/cpu-7cc4944cc9-khpgv                     Successfully assigned poi/cpu-7cc4944cc9-khpgv to minikube
+48m         Normal    Killing                        pod/cpu-7cc4944cc9-jvmk8                     Stopping container cpu
+48m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-v2fcl                     Readiness probe failed: Get "http://10.244.0.136:8001/health": dial tcp 10.244.0.136:8001: connect: connection refused
+48m         Normal    Killing                        pod/cpu-7cc4944cc9-v2fcl                     Stopping container cpu
+48m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-7nn9j
+48m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-khpgv
+48m         Normal    Scheduled                      pod/cpu-7cc4944cc9-b7x8m                     Successfully assigned poi/cpu-7cc4944cc9-b7x8m to minikube
+48m         Normal    Killing                        pod/cpu-7cc4944cc9-ncxq9                     Stopping container cpu
+48m         Normal    SuccessfulCreate               replicaset/memory-56f9c95f78                 Created pod: memory-56f9c95f78-6j22p
+48m         Normal    Killing                        pod/memory-56f9c95f78-hh9ms                  Stopping container memory
+48m         Normal    Scheduled                      pod/cpu-7cc4944cc9-7nn9j                     Successfully assigned poi/cpu-7cc4944cc9-7nn9j to minikube
+48m         Normal    Scheduled                      pod/memory-56f9c95f78-6j22p                  Successfully assigned poi/memory-56f9c95f78-6j22p to minikube
+48m         Normal    Killing                        pod/io-0                                     Stopping container io
+48m         Normal    Scheduled                      pod/io-0                                     Successfully assigned poi/io-0 to minikube
+48m         Normal    Pulling                        pod/cpu-7cc4944cc9-b7x8m                     Pulling image "samuelclunaa/poi-cpu:latest"
+48m         Normal    Pulling                        pod/memory-56f9c95f78-6j22p                  Pulling image "samuelclunaa/poi-memory:latest"
+48m         Normal    Pulling                        pod/cpu-7cc4944cc9-khpgv                     Pulling image "samuelclunaa/poi-cpu:latest"
+48m         Normal    Pulling                        pod/cpu-7cc4944cc9-7nn9j                     Pulling image "samuelclunaa/poi-cpu:latest"
+48m         Normal    Pulling                        pod/io-0                                     Pulling image "samuelclunaa/poi-io:latest"
+48m         Normal    Pulled                         pod/cpu-7cc4944cc9-khpgv                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.371s (1.371s including waiting). Image size: 74260186 bytes.
+48m         Normal    Created                        pod/cpu-7cc4944cc9-khpgv                     Container created
+48m         Normal    Started                        pod/cpu-7cc4944cc9-khpgv                     Container started
+48m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-khpgv                     Readiness probe failed: Get "http://10.244.0.146:8001/health": dial tcp 10.244.0.146:8001: connect: connection refused
+48m         Normal    Created                        pod/cpu-7cc4944cc9-b7x8m                     Container created
+48m         Normal    Pulled                         pod/cpu-7cc4944cc9-b7x8m                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.26s (2.501s including waiting). Image size: 74260186 bytes.
+48m         Normal    Started                        pod/cpu-7cc4944cc9-b7x8m                     Container started
+48m         Normal    Started                        pod/cpu-7cc4944cc9-7nn9j                     Container started
+48m         Normal    Pulled                         pod/cpu-7cc4944cc9-7nn9j                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.271s (3.654s including waiting). Image size: 74260186 bytes.
+48m         Normal    Created                        pod/cpu-7cc4944cc9-7nn9j                     Container created
+48m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-b7x8m                     Readiness probe failed: Get "http://10.244.0.147:8001/health": dial tcp 10.244.0.147:8001: connect: connection refused
+48m         Normal    Pulled                         pod/memory-56f9c95f78-6j22p                  Successfully pulled image "samuelclunaa/poi-memory:latest" in 1.281s (4.821s including waiting). Image size: 74260201 bytes.
+48m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-7nn9j                     Readiness probe failed: Get "http://10.244.0.148:8001/health": dial tcp 10.244.0.148:8001: connect: connection refused
+48m         Normal    Started                        pod/memory-56f9c95f78-6j22p                  Container started
+48m         Normal    Created                        pod/memory-56f9c95f78-6j22p                  Container created
+48m         Warning   Unhealthy                      pod/memory-56f9c95f78-6j22p                  Readiness probe failed: Get "http://10.244.0.149:8002/health": dial tcp 10.244.0.149:8002: connect: connection refused
+48m         Normal    Created                        pod/io-0                                     Container created
+48m         Normal    Pulled                         pod/io-0                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.486s (5.322s including waiting). Image size: 74260181 bytes.
+48m         Normal    Started                        pod/io-0                                     Container started
+47m         Normal    ResizeStarted                  pod/io-0                                     Pod resize started: {"containers":[{"name":"io","resources":{"limits":{"cpu":"400m","memory":"1000Mi"},"requests":{"cpu":"100m","memory":"250Mi"}}}],"generation":2}
+47m         Normal    ResizeCompleted                pod/io-0                                     Pod resize completed: {"containers":[{"name":"io","resources":{"limits":{"cpu":"400m","memory":"1000Mi"},"requests":{"cpu":"100m","memory":"250Mi"}}}],"generation":2}
+46m         Warning   Unhealthy                      pod/io-0                                     Liveness probe failed: Get "http://10.244.0.150:8003/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+45m         Normal    ResizeStarted                  pod/io-0                                     Pod resize started: {"containers":[{"name":"io","resources":{"limits":{"cpu":"1768m","memory":"1000Mi"},"requests":{"cpu":"442m","memory":"250Mi"}}}],"generation":3}
+45m         Normal    ResizeCompleted                pod/io-0                                     Pod resize completed: {"containers":[{"name":"io","resources":{"limits":{"cpu":"1768m","memory":"1000Mi"},"requests":{"cpu":"442m","memory":"250Mi"}}}],"generation":3}
+39m         Warning   Unhealthy                      pod/io-0                                     Readiness probe failed: Get "http://10.244.0.150:8003/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+38m         Normal    InPlaceResizedByVPA            pod/io-0                                     Pod was resized in place by VPA Updater.
+37m         Normal    EvictedByVPA                   pod/io-0                                     Pod was evicted by VPA Updater to apply resource recommendation.
+37m         Normal    EvictedPod                     verticalpodautoscaler/io-vpa-inplace         VPA Updater evicted Pod io-0 to apply resource recommendation.
+37m         Normal    Killing                        pod/io-0                                     Stopping container io
+34m         Warning   FailedScheduling               pod/io-0                                     0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+34m         Normal    Scheduled                      pod/cpu-7cc4944cc9-65r5z                     Successfully assigned poi/cpu-7cc4944cc9-65r5z to minikube
+34m         Normal    Scheduled                      pod/cpu-7cc4944cc9-xf2tz                     Successfully assigned poi/cpu-7cc4944cc9-xf2tz to minikube
+34m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-xf2tz
+34m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-65r5z
+34m         Normal    Killing                        pod/memory-56f9c95f78-6j22p                  Stopping container memory
+34m         Normal    Killing                        pod/cpu-7cc4944cc9-b7x8m                     Stopping container cpu
+34m         Normal    Scheduled                      pod/cpu-7cc4944cc9-44xtc                     Successfully assigned poi/cpu-7cc4944cc9-44xtc to minikube
+34m         Normal    Killing                        pod/cpu-7cc4944cc9-7nn9j                     Stopping container cpu
+34m         Normal    Scheduled                      pod/memory-56f9c95f78-lsw9d                  Successfully assigned poi/memory-56f9c95f78-lsw9d to minikube
+34m         Normal    Killing                        pod/cpu-7cc4944cc9-khpgv                     Stopping container cpu
+34m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-44xtc
+34m         Normal    SuccessfulCreate               replicaset/memory-56f9c95f78                 Created pod: memory-56f9c95f78-lsw9d
+34m         Normal    Scheduled                      pod/io-0                                     Successfully assigned poi/io-0 to minikube
+34m         Normal    Pulling                        pod/memory-56f9c95f78-lsw9d                  Pulling image "samuelclunaa/poi-memory:latest"
+34m         Normal    Pulling                        pod/io-0                                     Pulling image "samuelclunaa/poi-io:latest"
+34m         Normal    Pulling                        pod/cpu-7cc4944cc9-44xtc                     Pulling image "samuelclunaa/poi-cpu:latest"
+34m         Normal    Pulling                        pod/cpu-7cc4944cc9-65r5z                     Pulling image "samuelclunaa/poi-cpu:latest"
+34m         Normal    Pulling                        pod/cpu-7cc4944cc9-xf2tz                     Pulling image "samuelclunaa/poi-cpu:latest"
+34m         Normal    Pulled                         pod/cpu-7cc4944cc9-44xtc                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.406s (1.406s including waiting). Image size: 74260186 bytes.
+34m         Normal    Created                        pod/cpu-7cc4944cc9-44xtc                     Container created
+34m         Normal    Started                        pod/cpu-7cc4944cc9-44xtc                     Container started
+34m         Normal    Created                        pod/cpu-7cc4944cc9-xf2tz                     Container created
+34m         Normal    Pulled                         pod/cpu-7cc4944cc9-xf2tz                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.348s (2.683s including waiting). Image size: 74260186 bytes.
+34m         Normal    Started                        pod/cpu-7cc4944cc9-xf2tz                     Container started
+34m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-xf2tz                     Readiness probe failed: Get "http://10.244.0.153:8001/health": dial tcp 10.244.0.153:8001: connect: connection refused
+34m         Normal    Started                        pod/cpu-7cc4944cc9-65r5z                     Container started
+34m         Normal    Pulled                         pod/cpu-7cc4944cc9-65r5z                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.271s (3.806s including waiting). Image size: 74260186 bytes.
+34m         Normal    Created                        pod/cpu-7cc4944cc9-65r5z                     Container created
+34m         Normal    Pulled                         pod/io-0                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.287s (5.079s including waiting). Image size: 74260181 bytes.
+34m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-65r5z                     Readiness probe failed: Get "http://10.244.0.155:8001/health": dial tcp 10.244.0.155:8001: connect: connection refused
+34m         Normal    Created                        pod/io-0                                     Container created
+34m         Normal    Started                        pod/io-0                                     Container started
+34m         Normal    Started                        pod/memory-56f9c95f78-lsw9d                  Container started
+34m         Normal    Created                        pod/memory-56f9c95f78-lsw9d                  Container created
+34m         Normal    Pulled                         pod/memory-56f9c95f78-lsw9d                  Successfully pulled image "samuelclunaa/poi-memory:latest" in 1.276s (6.343s including waiting). Image size: 74260201 bytes.
+34m         Warning   Unhealthy                      pod/memory-56f9c95f78-lsw9d                  Readiness probe failed: Get "http://10.244.0.156:8002/health": dial tcp 10.244.0.156:8002: connect: connection refused
+33m         Normal    EvictedByVPA                   pod/io-0                                     Pod was evicted by VPA Updater to apply resource recommendation.
+33m         Normal    Killing                        pod/io-0                                     Stopping container io
+33m         Normal    Scheduled                      pod/io-0                                     Successfully assigned poi/io-0 to minikube
+33m         Normal    Pulled                         pod/io-0                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.285s (1.285s including waiting). Image size: 74260181 bytes.
+33m         Warning   Unhealthy                      pod/io-0                                     Startup probe failed: Get "http://10.244.0.157:8003/health": dial tcp 10.244.0.157:8003: connect: connection refused
+31m         Normal    Killing                        pod/io-0                                     Container io failed liveness probe, will be restarted
+31m         Warning   Unhealthy                      pod/io-0                                     Liveness probe failed: Get "http://10.244.0.157:8003/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+31m         Warning   Unhealthy                      pod/io-0                                     Readiness probe failed: Get "http://10.244.0.157:8003/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+31m         Normal    Pulling                        pod/io-0                                     Pulling image "samuelclunaa/poi-io:latest"
+31m         Normal    Created                        pod/io-0                                     Container created
+31m         Normal    Started                        pod/io-0                                     Container started
+31m         Warning   Unhealthy                      pod/io-0                                     Readiness probe failed: Get "http://10.244.0.157:8003/health": dial tcp 10.244.0.157:8003: connect: connection refused
+31m         Normal    Pulled                         pod/io-0                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.314s (1.314s including waiting). Image size: 74260181 bytes.
+29m         Normal    Killing                        pod/io-0                                     Stopping container io
+29m         Normal    EvictedByVPA                   pod/io-0                                     Pod was evicted by VPA Updater to apply resource recommendation.
+29m         Normal    Scheduled                      pod/io-0                                     Successfully assigned poi/io-0 to minikube
+29m         Normal    Pulling                        pod/io-0                                     Pulling image "samuelclunaa/poi-io:latest"
+29m         Normal    Pulled                         pod/io-0                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.375s (1.375s including waiting). Image size: 74260181 bytes.
+29m         Normal    Created                        pod/io-0                                     Container created
+29m         Normal    Started                        pod/io-0                                     Container started
+23m         Normal    EvictedPod                     verticalpodautoscaler/io-vpa-recreate        VPA Updater evicted Pod io-0 to apply resource recommendation.
+23m         Normal    EvictedByVPA                   pod/io-0                                     Pod was evicted by VPA Updater to apply resource recommendation.
+23m         Normal    Killing                        pod/io-0                                     Stopping container io
+20m         Warning   FailedScheduling               pod/io-0                                     0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+20m         Normal    Killing                        pod/cpu-7cc4944cc9-xf2tz                     Stopping container cpu
+20m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-nbd56
+20m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-29zfq
+20m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-lcfd6
+20m         Normal    Scheduled                      pod/memory-56f9c95f78-k9xwf                  Successfully assigned poi/memory-56f9c95f78-k9xwf to minikube
+20m         Normal    SuccessfulCreate               replicaset/memory-56f9c95f78                 Created pod: memory-56f9c95f78-k9xwf
+20m         Normal    Killing                        pod/cpu-7cc4944cc9-65r5z                     Stopping container cpu
+20m         Normal    Scheduled                      pod/io-0                                     Successfully assigned poi/io-0 to minikube
+20m         Normal    Killing                        pod/memory-56f9c95f78-lsw9d                  Stopping container memory
+20m         Normal    Scheduled                      pod/cpu-7cc4944cc9-lcfd6                     Successfully assigned poi/cpu-7cc4944cc9-lcfd6 to minikube
+20m         Normal    Killing                        pod/cpu-7cc4944cc9-44xtc                     Stopping container cpu
+20m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-44xtc                     Readiness probe failed: Get "http://10.244.0.152:8001/health": dial tcp 10.244.0.152:8001: connect: connection refused
+20m         Normal    Scheduled                      pod/cpu-7cc4944cc9-29zfq                     Successfully assigned poi/cpu-7cc4944cc9-29zfq to minikube
+20m         Normal    Scheduled                      pod/cpu-7cc4944cc9-nbd56                     Successfully assigned poi/cpu-7cc4944cc9-nbd56 to minikube
+20m         Normal    Pulling                        pod/cpu-7cc4944cc9-nbd56                     Pulling image "samuelclunaa/poi-cpu:latest"
+20m         Normal    Pulling                        pod/io-0                                     Pulling image "samuelclunaa/poi-io:latest"
+20m         Normal    Pulling                        pod/cpu-7cc4944cc9-lcfd6                     Pulling image "samuelclunaa/poi-cpu:latest"
+20m         Normal    Pulling                        pod/cpu-7cc4944cc9-29zfq                     Pulling image "samuelclunaa/poi-cpu:latest"
+20m         Normal    Pulling                        pod/memory-56f9c95f78-k9xwf                  Pulling image "samuelclunaa/poi-memory:latest"
+20m         Normal    Pulled                         pod/cpu-7cc4944cc9-nbd56                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.338s (1.339s including waiting). Image size: 74260186 bytes.
+20m         Normal    Created                        pod/cpu-7cc4944cc9-nbd56                     Container created
+20m         Normal    Started                        pod/cpu-7cc4944cc9-nbd56                     Container started
+20m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-nbd56                     Readiness probe failed: Get "http://10.244.0.160:8001/health": dial tcp 10.244.0.160:8001: connect: connection refused
+20m         Normal    Pulled                         pod/cpu-7cc4944cc9-lcfd6                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.245s (2.498s including waiting). Image size: 74260186 bytes.
+20m         Normal    Started                        pod/cpu-7cc4944cc9-lcfd6                     Container started
+20m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-lcfd6                     Readiness probe failed: Get "http://10.244.0.162:8001/health": dial tcp 10.244.0.162:8001: connect: connection refused
+20m         Normal    Created                        pod/cpu-7cc4944cc9-lcfd6                     Container created
+20m         Normal    Pulled                         pod/cpu-7cc4944cc9-29zfq                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.286s (3.754s including waiting). Image size: 74260186 bytes.
+20m         Normal    Created                        pod/cpu-7cc4944cc9-29zfq                     Container created
+20m         Normal    Started                        pod/cpu-7cc4944cc9-29zfq                     Container started
+20m         Normal    Created                        pod/io-0                                     Container created
+20m         Normal    Pulled                         pod/io-0                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.289s (5.009s including waiting). Image size: 74260181 bytes.
+20m         Normal    Started                        pod/io-0                                     Container started
+20m         Normal    Pulled                         pod/memory-56f9c95f78-k9xwf                  Successfully pulled image "samuelclunaa/poi-memory:latest" in 1.28s (6.234s including waiting). Image size: 74260201 bytes.
+20m         Normal    Created                        pod/memory-56f9c95f78-k9xwf                  Container created
+20m         Warning   Unhealthy                      pod/memory-56f9c95f78-k9xwf                  Readiness probe failed: Get "http://10.244.0.164:8002/health": dial tcp 10.244.0.164:8002: connect: connection refused
+20m         Normal    Started                        pod/memory-56f9c95f78-k9xwf                  Container started
+16m         Normal    Scheduled                      pod/io-1                                     Successfully assigned poi/io-1 to minikube
+16m         Normal    Pulling                        pod/io-1                                     Pulling image "samuelclunaa/poi-io:latest"
+16m         Normal    Started                        pod/io-1                                     Container started
+16m         Normal    Pulled                         pod/io-1                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.334s (1.334s including waiting). Image size: 74260181 bytes.
+16m         Normal    Created                        pod/io-1                                     Container created
+16m         Warning   Unhealthy                      pod/io-1                                     Startup probe failed: Get "http://10.244.0.165:8003/health": dial tcp 10.244.0.165:8003: connect: connection refused
+16m         Normal    Scheduled                      pod/io-2                                     Successfully assigned poi/io-2 to minikube
+16m         Normal    Pulling                        pod/io-2                                     Pulling image "samuelclunaa/poi-io:latest"
+16m         Normal    Created                        pod/io-2                                     Container created
+16m         Normal    Pulled                         pod/io-2                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.222s (1.222s including waiting). Image size: 74260181 bytes.
+16m         Normal    Started                        pod/io-2                                     Container started
+16m         Warning   Unhealthy                      pod/io-2                                     Startup probe failed: Get "http://10.244.0.166:8003/health": dial tcp 10.244.0.166:8003: connect: connection refused
+14m         Normal    Killing                        pod/io-2                                     Stopping container io
+14m         Normal    SuccessfulDelete               statefulset/io                               Delete Pod io-2 in StatefulSet io successful
+14m         Normal    Killing                        pod/io-1                                     Stopping container io
+14m         Normal    SuccessfulDelete               statefulset/io                               Delete Pod io-1 in StatefulSet io successful
+13m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-29zfq                     Readiness probe failed: Get "http://10.244.0.161:8001/health": dial tcp 10.244.0.161:8001: connect: connection refused
+13m         Normal    Killing                        pod/io-0                                     Stopping container io
+13m         Normal    Scheduled                      pod/cpu-7cc4944cc9-sc974                     Successfully assigned poi/cpu-7cc4944cc9-sc974 to minikube
+13m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-sc974
+13m         Normal    Scheduled                      pod/cpu-7cc4944cc9-vmjf7                     Successfully assigned poi/cpu-7cc4944cc9-vmjf7 to minikube
+13m         Normal    Killing                        pod/memory-56f9c95f78-k9xwf                  Stopping container memory
+13m         Normal    Killing                        pod/cpu-7cc4944cc9-29zfq                     Stopping container cpu
+13m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-qqpgj
+13m         Normal    Killing                        pod/cpu-7cc4944cc9-lcfd6                     Stopping container cpu
+13m         Normal    SuccessfulCreate               replicaset/cpu-7cc4944cc9                    Created pod: cpu-7cc4944cc9-vmjf7
+13m         Normal    Scheduled                      pod/memory-56f9c95f78-mxw69                  Successfully assigned poi/memory-56f9c95f78-mxw69 to minikube
+13m         Normal    Killing                        pod/cpu-7cc4944cc9-nbd56                     Stopping container cpu
+13m         Normal    SuccessfulCreate               replicaset/memory-56f9c95f78                 Created pod: memory-56f9c95f78-mxw69
+13m         Normal    Scheduled                      pod/cpu-7cc4944cc9-qqpgj                     Successfully assigned poi/cpu-7cc4944cc9-qqpgj to minikube
+13m         Normal    Pulling                        pod/cpu-7cc4944cc9-sc974                     Pulling image "samuelclunaa/poi-cpu:latest"
+13m         Normal    Pulling                        pod/memory-56f9c95f78-mxw69                  Pulling image "samuelclunaa/poi-memory:latest"
+13m         Normal    Pulling                        pod/cpu-7cc4944cc9-qqpgj                     Pulling image "samuelclunaa/poi-cpu:latest"
+13m         Normal    Pulling                        pod/cpu-7cc4944cc9-vmjf7                     Pulling image "samuelclunaa/poi-cpu:latest"
+13m         Normal    SuccessfulCreate               statefulset/io                               Create Pod io-0 in StatefulSet io successful
+13m         Normal    Pulling                        pod/io-0                                     Pulling image "samuelclunaa/poi-io:latest"
+13m         Normal    Scheduled                      pod/io-0                                     Successfully assigned poi/io-0 to minikube
+13m         Normal    Pulled                         pod/cpu-7cc4944cc9-vmjf7                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.381s (1.381s including waiting). Image size: 74260186 bytes.
+13m         Normal    Started                        pod/cpu-7cc4944cc9-vmjf7                     Container started
+13m         Normal    Created                        pod/cpu-7cc4944cc9-vmjf7                     Container created
+13m         Normal    Created                        pod/memory-56f9c95f78-mxw69                  Container created
+13m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-vmjf7                     Readiness probe failed: Get "http://10.244.0.168:8001/health": dial tcp 10.244.0.168:8001: connect: connection refused
+13m         Normal    Pulled                         pod/memory-56f9c95f78-mxw69                  Successfully pulled image "samuelclunaa/poi-memory:latest" in 1.277s (2.483s including waiting). Image size: 74260201 bytes.
+13m         Normal    Started                        pod/memory-56f9c95f78-mxw69                  Container started
+13m         Warning   Unhealthy                      pod/memory-56f9c95f78-mxw69                  Readiness probe failed: Get "http://10.244.0.169:8002/health": dial tcp 10.244.0.169:8002: connect: connection refused
+13m         Normal    Pulled                         pod/cpu-7cc4944cc9-qqpgj                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.288s (3.673s including waiting). Image size: 74260186 bytes.
+13m         Normal    Created                        pod/cpu-7cc4944cc9-qqpgj                     Container created
+13m         Normal    Started                        pod/cpu-7cc4944cc9-qqpgj                     Container started
+13m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-qqpgj                     Readiness probe failed: Get "http://10.244.0.171:8001/health": dial tcp 10.244.0.171:8001: connect: connection refused
+13m         Normal    Pulled                         pod/cpu-7cc4944cc9-sc974                     Successfully pulled image "samuelclunaa/poi-cpu:latest" in 1.358s (5.023s including waiting). Image size: 74260186 bytes.
+13m         Normal    Created                        pod/cpu-7cc4944cc9-sc974                     Container created
+13m         Normal    Started                        pod/cpu-7cc4944cc9-sc974                     Container started
+13m         Normal    Created                        pod/io-0                                     Container created
+13m         Normal    Pulled                         pod/io-0                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.255s (5.183s including waiting). Image size: 74260181 bytes.
+13m         Normal    Started                        pod/io-0                                     Container started
+13m         Warning   Unhealthy                      pod/cpu-7cc4944cc9-sc974                     Readiness probe failed: Get "http://10.244.0.170:8001/health": dial tcp 10.244.0.170:8001: connect: connection refused
+13m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/io-hpa-conservador   failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+13m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/io-hpa-conservador   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+13m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/io-hpa-conservador   failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+13m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/io-hpa-conservador   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+12m         Normal    Scheduled                      pod/io-1                                     Successfully assigned poi/io-1 to minikube
+12m         Normal    SuccessfulCreate               statefulset/io                               Create Pod io-1 in StatefulSet io successful
+12m         Normal    SuccessfulRescale              horizontalpodautoscaler/io-hpa-conservador   New size: 2; reason: cpu resource utilization (percentage of request) above target
+12m         Normal    Pulling                        pod/io-1                                     Pulling image "samuelclunaa/poi-io:latest"
+12m         Normal    Pulled                         pod/io-1                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.479s (1.479s including waiting). Image size: 74260181 bytes.
+12m         Normal    Created                        pod/io-1                                     Container created
+12m         Normal    Started                        pod/io-1                                     Container started
+12m         Warning   Unhealthy                      pod/io-1                                     Startup probe failed: Get "http://10.244.0.173:8003/health": dial tcp 10.244.0.173:8003: connect: connection refused
+10m         Normal    Pulling                        pod/io-2                                     Pulling image "samuelclunaa/poi-io:latest"
+10m         Normal    SuccessfulCreate               statefulset/io                               Create Pod io-2 in StatefulSet io successful
+10m         Normal    SuccessfulRescale              horizontalpodautoscaler/io-hpa-conservador   New size: 3; reason: cpu resource utilization (percentage of request) above target
+10m         Normal    Scheduled                      pod/io-2                                     Successfully assigned poi/io-2 to minikube
+10m         Normal    Created                        pod/io-2                                     Container created
+10m         Normal    Started                        pod/io-2                                     Container started
+10m         Normal    Pulled                         pod/io-2                                     Successfully pulled image "samuelclunaa/poi-io:latest" in 1.358s (1.358s including waiting). Image size: 74260181 bytes.
+10m         Warning   Unhealthy                      pod/io-2                                     Startup probe failed: Get "http://10.244.0.174:8003/health": dial tcp 10.244.0.174:8003: connect: connection refused

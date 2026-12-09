@@ -1,0 +1,20 @@
+{
+  "app": "cpu",
+  "endpoint": "mix",
+  "rate_target": 1,
+  "duration": "1s",
+  "requests": 4904,
+  "throughput_rps": 6.858721242671259,
+  "error_rate": 0.5921696574225123,
+  "dropped_iterations": 245,
+  "vus_max": 305,
+  "latency_ms": {
+    "avg": 6841.59492727773,
+    "min": 0,
+    "p50": 530.408715,
+    "p90": 21511.7688787,
+    "p95": 29989.47008285,
+    "p99": 30000.512763410003,
+    "max": 30001.362163
+  }
+}

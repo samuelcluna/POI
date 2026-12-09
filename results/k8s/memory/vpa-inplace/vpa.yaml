@@ -1,0 +1,59 @@
+apiVersion: v1
+items:
+- apiVersion: autoscaling.k8s.io/v1
+  kind: VerticalPodAutoscaler
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"autoscaling.k8s.io/v1","kind":"VerticalPodAutoscaler","metadata":{"annotations":{},"name":"memory-vpa-inplace","namespace":"poi"},"spec":{"resourcePolicy":{"containerPolicies":[{"containerName":"memory","controlledResources":["cpu","memory"],"controlledValues":"RequestsAndLimits","maxAllowed":{"cpu":"2","memory":"2Gi"},"minAllowed":{"cpu":"100m","memory":"128Mi"}}]},"targetRef":{"apiVersion":"apps/v1","kind":"Deployment","name":"memory"},"updatePolicy":{"minReplicas":1,"updateMode":"InPlaceOrRecreate"}}}
+    creationTimestamp: "2026-12-06T21:54:03Z"
+    generation: 1
+    name: memory-vpa-inplace
+    namespace: poi
+    resourceVersion: "1104506"
+    uid: f9fa5612-19b0-442d-b718-f302fd72d64f
+  spec:
+    resourcePolicy:
+      containerPolicies:
+      - containerName: memory
+        controlledResources:
+        - cpu
+        - memory
+        controlledValues: RequestsAndLimits
+        maxAllowed:
+          cpu: "2"
+          memory: 2Gi
+        minAllowed:
+          cpu: 100m
+          memory: 128Mi
+    targetRef:
+      apiVersion: apps/v1
+      kind: Deployment
+      name: memory
+    updatePolicy:
+      minReplicas: 1
+      updateMode: InPlaceOrRecreate
+  status:
+    conditions:
+    - lastTransitionTime: "2026-12-06T21:54:38Z"
+      status: "True"
+      type: RecommendationProvided
+    observedGeneration: 1
+    recommendation:
+      containerRecommendations:
+      - containerName: memory
+        lowerBound:
+          cpu: 352m
+          memory: "407982291"
+        target:
+          cpu: 1168m
+          memory: "511772986"
+        uncappedTarget:
+          cpu: 1168m
+          memory: "511772986"
+        upperBound:
+          cpu: "2"
+          memory: 2Gi
+kind: List
+metadata:
+  resourceVersion: ""

@@ -32,3 +32,35 @@ results/<app>/summary.csv   uma linha por (cenário, demanda), com tudo agregado
 `vm_metrics.csv` traz as mesmas grandezas por segundo, além do uso de cada vCPU (`cpuN_pct`).
 Para regenerar o `summary.csv`: `python3 experiments/summarize.py results/<app>`.
 Para gerar os gráficos em `results/<app>/figures/`: `uv run --no-project --with matplotlib python experiments/plot.py results/<app>`.
+
+## Autoescalonamento no Kubernetes (atividade 5.2)
+
+Gerado por `experiments/k8s/run_all.sh` (um cenário: `experiments/k8s/run_scenario.sh <app> <política>`).
+Os gráficos e o `summary.csv` saem de `uv run --no-project --with matplotlib python experiments/k8s/analyze.py results/k8s`.
+
+```
+results/k8s/<app>/<política>/      política: baseline, hpa-conservador, hpa-agressivo, vpa-inplace, vpa-recreate
+  k6_raw.csv.gz     todas as requisições (instante, duração, endpoint, status)
+  k6_summary.json   resumo do k6
+  cluster.jsonl     a cada 5 s: pods (pronto, reinícios, requests/limits efetivos), uso do metrics-server, HPA e VPA
+  events.txt        eventos do namespace poi ao fim do cenário (a última hora)
+  hpa.txt, vpa.yaml estado final do HPA e do VPA
+  meta.json         app, política, degraus e horário de início/fim da carga (epoch)
+results/k8s/<app>_tempo.png      vazão, p95, erros, réplicas e CPU ao longo do tempo
+results/k8s/<app>_degraus.png    p95, % da demanda atendida e CPU reservada por degrau
+results/k8s/<app>_memoria.png    memória reservada e usada ao longo do tempo
+results/k8s/summary.csv          uma linha por (app, política, degrau) e uma de total
+```
+
+| Coluna | Significado |
+|---|---|
+| `stage`, `rate_target` | degrau e demanda (req/s); as médias descartam os 5 s de rampa |
+| `throughput_rps` | requisições bem-sucedidas por segundo, contadas no instante de envio |
+| `p50_ms`, `p95_ms` | latência das requisições bem-sucedidas |
+| `errors_pct` | requisições com timeout (30 s), erro de conexão ou status 5xx |
+| `cache_miss_pct` | memory: `GET /cache` respondidos com 404 |
+| `replicas_avg`, `replicas_max` | réplicas prontas |
+| `cpu_used_m`, `cpu_req_m` | CPU usada (metrics-server) e reservada (soma dos requests), em milicores |
+| `mem_used_mi`, `mem_req_mi` | idem para memória, em MiB |
+| `restarts` | reinícios de container nos pods que existiam no fim do cenário |
+| `cpu_core_min` | CPU reservada integrada durante a carga |
